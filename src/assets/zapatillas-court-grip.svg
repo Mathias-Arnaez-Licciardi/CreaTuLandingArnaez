@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Zapatillas de padel</title>
+  <desc id="desc">Ilustracion de zapatillas deportivas para cancha de padel.</desc>
+  <rect width="640" height="420" fill="#f4f7f2"/>
+  <path d="M80 314c88-28 196-34 326-18 69 9 117 23 154 42 24 12 18 45-9 48H100c-34 0-51-61-20-72Z" fill="#d8e5e4"/>
+  <g transform="translate(74 136)">
+    <path d="M32 120c42-8 85-31 128-70 22 28 53 49 94 63 47 17 111 22 190 16 38-3 71 14 99 49 10 13 4 33-13 38-93 25-209 26-348 3-61-10-112-24-152-40-32-13-30-52 2-59Z" fill="#122033"/>
+    <path d="M72 124c38-12 73-34 106-66 20 23 47 40 81 51 46 15 105 18 177 10 33-4 61 8 84 36-86 20-194 20-324 0-47-7-88-18-124-31Z" fill="#ffffff"/>
+    <path d="M214 106c24 10 52 16 84 18l-52 46c-36-8-67-19-93-33l61-31Z" fill="#159447"/>
+    <path d="M39 170c132 39 293 48 483 28" fill="none" stroke="#159447" stroke-width="15" stroke-linecap="round"/>
+    <g fill="none" stroke="#122033" stroke-width="10" stroke-linecap="round">
+      <path d="M237 92l-38 37"/>
+      <path d="M283 104l-40 38"/>
+      <path d="M330 109l-42 42"/>
+    </g>
+  </g>
+  <text x="48" y="376" fill="#122033" font-family="Arial, sans-serif" font-size="32" font-weight="700">Zapatillas Court Grip</text>
+</svg>

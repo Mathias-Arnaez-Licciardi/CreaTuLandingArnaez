@@ -1,8 +1,29 @@
 import React from 'react';
+import palaProCarbon from '../../assets/pala-pro-carbon.svg';
+import pelotasPadel from '../../assets/pelotas-padel.svg';
+import zapatillasCourtGrip from '../../assets/zapatillas-court-grip.svg';
 import './ItemListContainer.css';
 
 function ItemListContainer({ greeting }) {
   const featuredCategories = ['Palas', 'Zapatillas', 'Pelotas', 'Bolsos'];
+  const productPreviews = [
+    {
+      badge: 'Novedad',
+      name: 'Pala Pro Carbon 24K',
+      image: palaProCarbon,
+      featured: true,
+    },
+    {
+      badge: 'Top ventas',
+      name: 'Zapatillas Court Grip',
+      image: zapatillasCourtGrip,
+    },
+    {
+      badge: 'Oferta',
+      name: 'Tubo de Pelotas x3',
+      image: pelotasPadel,
+    },
+  ];
 
   return (
     <section className="item-list-container" id="inicio">
@@ -24,18 +45,18 @@ function ItemListContainer({ greeting }) {
       </div>
 
       <div className="item-list-container__panel" aria-label="Vista previa del catalogo">
-        <article className="product-preview product-preview--large">
-          <span>Novedad</span>
-          <strong>Pala Pro Carbon 24K</strong>
-        </article>
-        <article className="product-preview">
-          <span>Top ventas</span>
-          <strong>Zapatillas Court Grip</strong>
-        </article>
-        <article className="product-preview">
-          <span>Oferta</span>
-          <strong>Tubo de Pelotas x3</strong>
-        </article>
+        {productPreviews.map((product) => (
+          <article
+            key={product.name}
+            className={`product-preview${product.featured ? ' product-preview--large' : ''}`}
+          >
+            <img className="product-preview__image" src={product.image} alt={product.name} />
+            <div className="product-preview__info">
+              <span>{product.badge}</span>
+              <strong>{product.name}</strong>
+            </div>
+          </article>
+        ))}
       </div>
     </section>
   );
