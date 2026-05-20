@@ -1,7 +1,7 @@
 import React from 'react';
-import palaProCarbon from '../../assets/pala-pro-carbon.svg';
-import pelotasPadel from '../../assets/pelotas-padel.svg';
-import zapatillasCourtGrip from '../../assets/zapatillas-court-grip.svg';
+import palaBabolat from '../../assets/pala-babolat.jpg';
+import tuboPelotasPadel from '../../assets/tubo-pelotas-padel.jpg';
+import zapatillasBullpadel from '../../assets/zapatillas-bullpadel.jpeg';
 import './ItemListContainer.css';
 
 function ItemListContainer({ greeting }) {
@@ -10,18 +10,18 @@ function ItemListContainer({ greeting }) {
     {
       badge: 'Novedad',
       name: 'Pala Pro Carbon 24K',
-      image: palaProCarbon,
+      image: palaBabolat,
       featured: true,
     },
     {
       badge: 'Top ventas',
       name: 'Zapatillas Court Grip',
-      image: zapatillasCourtGrip,
+      image: zapatillasBullpadel,
     },
     {
       badge: 'Oferta',
       name: 'Tubo de Pelotas x3',
-      image: pelotasPadel,
+      image: tuboPelotasPadel,
     },
   ];
 
