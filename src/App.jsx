@@ -7,7 +7,7 @@ function App() {
     <>
       <NavBar />
       <main>
-        <ItemListContainer greeting="Bienvenidos a Arnaez Store, tu tienda online de indumentaria urbana" />
+        <ItemListContainer greeting="Bienvenidos a Arnaez Padel Shop, tu tienda online de palas, zapatillas y accesorios de padel" />
       </main>
     </>
   );

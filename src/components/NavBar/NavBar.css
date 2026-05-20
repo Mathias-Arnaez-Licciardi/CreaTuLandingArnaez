@@ -30,7 +30,7 @@
   height: 42px;
   border-radius: 8px;
   color: #ffffff;
-  background: #285fb2;
+  background: #159447;
   font-weight: 900;
   letter-spacing: 0;
 }
@@ -60,7 +60,7 @@
 
 .navbar__link:hover {
   color: #122033;
-  background: rgba(40, 95, 178, 0.09);
+  background: rgba(21, 148, 71, 0.1);
 }
 
 @media (max-width: 720px) {

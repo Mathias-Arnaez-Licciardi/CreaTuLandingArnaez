@@ -6,7 +6,7 @@
   min-height: calc(100vh - 76px);
   padding: clamp(48px, 7vw, 88px) 6vw;
   background:
-    linear-gradient(120deg, rgba(40, 95, 178, 0.1), transparent 42%),
+    linear-gradient(120deg, rgba(21, 148, 71, 0.12), transparent 42%),
     linear-gradient(180deg, #f9faf7 0%, #edf3f4 100%);
 }
 
@@ -16,7 +16,7 @@
 
 .item-list-container__eyebrow {
   margin: 0 0 14px;
-  color: #d34f35;
+  color: #159447;
   font-size: 0.86rem;
   font-weight: 850;
   text-transform: uppercase;
@@ -81,8 +81,8 @@
   grid-column: span 2;
   min-height: 260px;
   background:
-    linear-gradient(135deg, rgba(40, 95, 178, 0.88), rgba(31, 42, 68, 0.92)),
-    #285fb2;
+    linear-gradient(135deg, rgba(21, 148, 71, 0.9), rgba(31, 42, 68, 0.92)),
+    #159447;
 }
 
 .product-preview span {
