@@ -4,6 +4,8 @@ import palaWilson from '../assets/pala-wilson.png';
 import paleteroAdidas from '../assets/paletero-adidas.png';
 import paleteroHead from '../assets/paletero-head.jpg';
 import paleteroWilsonRojo from '../assets/paletero-wilson-rojo.jpeg';
+import pelotasHead from '../assets/pelotas-head.webp';
+import pelotasNox from '../assets/pelotas-nox.webp';
 import tuboPelotasPadel from '../assets/tubo-pelotas-padel.jpg';
 import zapatillasAdidas from '../assets/zapatillas-adidas.jpeg';
 import zapatillasBabolat from '../assets/zapatillas-babolat.jpeg';
@@ -74,22 +76,22 @@ export const products = [
     description: 'Tubo de tres pelotas presurizadas para partidos y entrenamientos.',
   },
   {
-    id: 'pelotas-training-pack',
-    name: 'Pack Pelotas Training x3',
+    id: 'pelotas-nox-pro',
+    name: 'Tubo de Pelotas Nox Pro',
     category: 'pelotas',
-    price: 11800,
+    price: 13200,
     stock: 22,
-    image: tuboPelotasPadel,
-    description: 'Pack economico para clases y practicas, con rebote parejo durante varios entrenamientos.',
+    image: pelotasNox,
+    description: 'Pelotas Nox para entrenamientos intensos, con buen rebote y durabilidad en cancha rapida.',
   },
   {
-    id: 'pelotas-pro-match',
-    name: 'Pelotas Pro Match',
+    id: 'pelotas-head-padel-pro',
+    name: 'Tubo de Pelotas Head Padel Pro',
     category: 'pelotas',
-    price: 16900,
+    price: 15800,
     stock: 14,
-    image: tuboPelotasPadel,
-    description: 'Pelotas pensadas para partidos competitivos, con buena velocidad y presion constante.',
+    image: pelotasHead,
+    description: 'Pelotas Head para partidos competitivos, con sensacion firme y salida pareja en cada golpe.',
   },
   {
     id: 'paletero-adidas-tour',
