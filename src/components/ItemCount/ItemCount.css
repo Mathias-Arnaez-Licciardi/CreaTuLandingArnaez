@@ -1,0 +1,42 @@
+.item-count {
+  display: grid;
+  gap: 12px;
+  max-width: 280px;
+}
+
+.item-count__controls {
+  display: grid;
+  grid-template-columns: 44px 1fr 44px;
+  overflow: hidden;
+  min-height: 44px;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.item-count button {
+  border: 0;
+  color: #122033;
+  background: #ffffff;
+  cursor: pointer;
+  font-weight: 900;
+}
+
+.item-count__controls span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #122033;
+  font-weight: 900;
+}
+
+.item-count__add {
+  min-height: 46px;
+  border-radius: 8px;
+  color: #ffffff !important;
+  background: #159447 !important;
+}
+
+.item-count__add:hover {
+  background: #127a3d !important;
+}

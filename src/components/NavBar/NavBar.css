@@ -63,6 +63,16 @@
   background: rgba(21, 148, 71, 0.1);
 }
 
+.navbar__link--active {
+  color: #ffffff;
+  background: #159447;
+}
+
+.navbar__link--active:hover {
+  color: #ffffff;
+  background: #127a3d;
+}
+
 @media (max-width: 720px) {
   .navbar {
     align-items: stretch;

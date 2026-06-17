@@ -1,0 +1,30 @@
+.not-found {
+  min-height: calc(100vh - 76px);
+  padding: 72px 6vw;
+  background: #f9faf7;
+}
+
+.not-found p {
+  margin: 0 0 12px;
+  color: #159447;
+  font-weight: 900;
+}
+
+.not-found h1 {
+  margin: 0 0 24px;
+  color: #122033;
+  font-size: clamp(2.2rem, 6vw, 4.5rem);
+}
+
+.not-found a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 8px;
+  color: #ffffff;
+  background: #159447;
+  font-weight: 800;
+  text-decoration: none;
+}
