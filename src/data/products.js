@@ -1,5 +1,12 @@
 import palaBabolat from '../assets/pala-babolat.jpg';
+import palaSiux from '../assets/pala-siux.png';
+import palaWilson from '../assets/pala-wilson.png';
+import paleteroAdidas from '../assets/paletero-adidas.png';
+import paleteroHead from '../assets/paletero-head.jpg';
+import paleteroWilsonRojo from '../assets/paletero-wilson-rojo.jpeg';
 import tuboPelotasPadel from '../assets/tubo-pelotas-padel.jpg';
+import zapatillasAdidas from '../assets/zapatillas-adidas.jpeg';
+import zapatillasBabolat from '../assets/zapatillas-babolat.jpeg';
 import zapatillasBullpadel from '../assets/zapatillas-bullpadel.jpeg';
 
 export const products = [
@@ -10,16 +17,25 @@ export const products = [
     price: 265000,
     stock: 6,
     image: palaBabolat,
-    description: 'Pala de potencia para jugadores que buscan buena salida de bola y control en la red.',
+    description: 'Pala de potencia para jugadores ofensivos que buscan buena salida de bola y control en la red.',
   },
   {
-    id: 'pala-babolat-air',
-    name: 'Pala Babolat Air Veron',
+    id: 'pala-siux-fenix',
+    name: 'Pala Siux Fenix Pro',
     category: 'palas',
-    price: 218000,
-    stock: 4,
-    image: palaBabolat,
-    description: 'Modelo liviano y manejable, pensado para jugadores que suben rapido a volear.',
+    price: 232000,
+    stock: 5,
+    image: palaSiux,
+    description: 'Modelo equilibrado para jugadores que necesitan defensa firme y golpes comodos desde el fondo.',
+  },
+  {
+    id: 'pala-wilson-blade',
+    name: 'Pala Wilson Blade Elite',
+    category: 'palas',
+    price: 198000,
+    stock: 7,
+    image: palaWilson,
+    description: 'Pala manejable con buen punto dulce, ideal para mejorar precision sin perder potencia.',
   },
   {
     id: 'zapatillas-bullpadel',
@@ -31,13 +47,22 @@ export const products = [
     description: 'Zapatillas con buena traccion para canchas de cesped sintetico y desplazamientos laterales.',
   },
   {
-    id: 'zapatillas-court-grip',
-    name: 'Zapatillas Court Grip',
+    id: 'zapatillas-adidas-court',
+    name: 'Zapatillas Adidas Court Jam',
     category: 'zapatillas',
-    price: 87000,
-    stock: 5,
-    image: zapatillasBullpadel,
-    description: 'Calzado comodo para entrenamientos y partidos, con suela pensada para padel.',
+    price: 112000,
+    stock: 6,
+    image: zapatillasAdidas,
+    description: 'Calzado resistente para entrenar seguido, con refuerzo lateral para cambios de direccion.',
+  },
+  {
+    id: 'zapatillas-babolat-jet',
+    name: 'Zapatillas Babolat Jet Premura',
+    category: 'zapatillas',
+    price: 126500,
+    stock: 4,
+    image: zapatillasBabolat,
+    description: 'Zapatillas livianas para moverse rapido, frenar seguro y llegar mejor a las bolas cortas.',
   },
   {
     id: 'tubo-pelotas-adidas',
@@ -49,13 +74,49 @@ export const products = [
     description: 'Tubo de tres pelotas presurizadas para partidos y entrenamientos.',
   },
   {
-    id: 'paletero-team',
-    name: 'Bolso Paletero Team',
+    id: 'pelotas-training-pack',
+    name: 'Pack Pelotas Training x3',
+    category: 'pelotas',
+    price: 11800,
+    stock: 22,
+    image: tuboPelotasPadel,
+    description: 'Pack economico para clases y practicas, con rebote parejo durante varios entrenamientos.',
+  },
+  {
+    id: 'pelotas-pro-match',
+    name: 'Pelotas Pro Match',
+    category: 'pelotas',
+    price: 16900,
+    stock: 14,
+    image: tuboPelotasPadel,
+    description: 'Pelotas pensadas para partidos competitivos, con buena velocidad y presion constante.',
+  },
+  {
+    id: 'paletero-adidas-tour',
+    name: 'Paletero Adidas Tour',
     category: 'bolsos',
-    price: 69000,
+    price: 74500,
     stock: 7,
-    image: palaBabolat,
-    description: 'Bolso amplio para llevar pala, ropa y accesorios a la cancha.',
+    image: paleteroAdidas,
+    description: 'Bolso amplio con espacio para palas, ropa y accesorios para ir comodo a la cancha.',
+  },
+  {
+    id: 'paletero-head-core',
+    name: 'Paletero Head Core',
+    category: 'bolsos',
+    price: 63500,
+    stock: 9,
+    image: paleteroHead,
+    description: 'Paletero practico para uso diario, con bolsillos separados y buen espacio interior.',
+  },
+  {
+    id: 'paletero-wilson-rojo',
+    name: 'Paletero Wilson Rojo',
+    category: 'bolsos',
+    price: 70200,
+    stock: 5,
+    image: paleteroWilsonRojo,
+    description: 'Bolso resistente con diseno deportivo, ideal para llevar dos palas y zapatillas.',
   },
 ];
 
