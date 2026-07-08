@@ -1,0 +1,116 @@
+.checkout {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.75fr) minmax(280px, 1fr);
+  gap: clamp(28px, 5vw, 64px);
+  align-items: start;
+  min-height: calc(100vh - 76px);
+  padding: clamp(42px, 6vw, 76px) 6vw;
+  background: linear-gradient(180deg, #f9faf7 0%, #edf3f4 100%);
+}
+
+.checkout__intro,
+.checkout__form,
+.checkout--success {
+  width: min(620px, 100%);
+}
+
+.checkout__intro p,
+.checkout--success p {
+  margin: 0 0 12px;
+  color: #159447;
+  font-size: 0.86rem;
+  font-weight: 850;
+  text-transform: uppercase;
+}
+
+.checkout h1 {
+  margin: 0 0 18px;
+  color: #122033;
+  font-size: clamp(2.1rem, 5vw, 4rem);
+  line-height: 1;
+}
+
+.checkout__intro span {
+  color: #4f5c6e;
+  font-size: 1.15rem;
+  font-weight: 850;
+}
+
+.checkout__form {
+  display: grid;
+  gap: 16px;
+  padding: 22px;
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 16px 34px rgba(17, 24, 39, 0.08);
+}
+
+.checkout__form label {
+  display: grid;
+  gap: 8px;
+  color: #122033;
+  font-weight: 800;
+}
+
+.checkout__form input {
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid rgba(15, 23, 42, 0.14);
+  border-radius: 8px;
+  color: #122033;
+  background: #f9faf7;
+  font: inherit;
+}
+
+.checkout__form button,
+.checkout--success a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  border: 0;
+  border-radius: 8px;
+  color: #ffffff;
+  background: #159447;
+  cursor: pointer;
+  font-weight: 850;
+  text-decoration: none;
+}
+
+.checkout__form button:disabled {
+  cursor: not-allowed;
+  opacity: 0.72;
+}
+
+.checkout__error {
+  margin: 0;
+  color: #d34f35;
+  font-weight: 800;
+}
+
+.checkout--success {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-content: center;
+  justify-items: start;
+}
+
+.checkout--success span {
+  color: #4f5c6e;
+  font-weight: 800;
+}
+
+.checkout--success strong {
+  margin: 8px 0 22px;
+  color: #122033;
+  font-size: clamp(1.3rem, 3vw, 2rem);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 760px) {
+  .checkout {
+    grid-template-columns: 1fr;
+    padding: 42px 5vw;
+  }
+}

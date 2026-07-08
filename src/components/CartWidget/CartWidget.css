@@ -10,6 +10,7 @@
   color: #122033;
   background: #ffffff;
   cursor: pointer;
+  text-decoration: none;
   transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
 }
 

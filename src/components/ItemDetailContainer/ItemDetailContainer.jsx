@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { useParams } from 'react-router-dom';
-import { getProductById } from '../../data/products.js';
+import { getProductById } from '../../services/productService.js';
 import ItemDetail from '../ItemDetail/ItemDetail.jsx';
 import './ItemDetailContainer.css';
 
@@ -14,6 +14,7 @@ function ItemDetailContainer() {
 
     getProductById(itemId)
       .then((data) => setProduct(data))
+      .catch(() => setProduct(null))
       .finally(() => setLoading(false));
   }, [itemId]);
 

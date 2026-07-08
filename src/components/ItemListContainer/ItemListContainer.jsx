@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { getProducts } from '../../data/products.js';
+import { getProducts } from '../../services/productService.js';
 import ItemList from '../ItemList/ItemList.jsx';
 import './ItemListContainer.css';
 
@@ -14,6 +14,7 @@ function ItemListContainer({ greeting }) {
 
     getProducts(categoryId)
       .then((data) => setProducts(data))
+      .catch(() => setProducts([]))
       .finally(() => setLoading(false));
   }, [categoryId]);
 
@@ -25,8 +26,8 @@ function ItemListContainer({ greeting }) {
         <p className="catalog-hero__eyebrow">E-commerce React JS</p>
         <h1>{title}</h1>
         <p className="catalog-hero__description">
-          Catalogo de productos para padel. Podes entrar a cada producto para ver su detalle y probar el contador de
-          unidades.
+          Catalogo de productos para padel. Podes ver el detalle, elegir cantidades, armar tu carrito y finalizar la
+          compra desde el checkout.
         </p>
         <div className="catalog-hero__links">
           <Link to="/category/palas">Palas</Link>

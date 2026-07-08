@@ -22,6 +22,11 @@
   font-weight: 900;
 }
 
+.item-count button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
 .item-count__controls span {
   display: inline-flex;
   align-items: center;
